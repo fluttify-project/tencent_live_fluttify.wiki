@@ -1,5 +1,9 @@
+## 接口使用
+- [播放](https://github.com/fluttify-project/tencent_live_fluttify/wiki/%E6%92%AD%E6%94%BE)
+- [推流](https://github.com/fluttify-project/tencent_live_fluttify/wiki/%E6%8B%89%E6%B5%81)
+- [拉流](https://github.com/fluttify-project/tencent_live_fluttify/wiki/%E6%8E%A8%E6%B5%81)
 - [接口文档](https://pub.flutter-io.cn/documentation/tencent_live_fluttify/latest/)
-- [常见问题](https://github.com/fluttify-project/tencent_live_fluttify/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
-- 接口使用
-    - [推流](https://github.com/fluttify-project/tencent_live_fluttify/wiki/%E6%8B%89%E6%B5%81)
-    - [拉流](https://github.com/fluttify-project/tencent_live_fluttify/wiki/%E6%8E%A8%E6%B5%81)
+## 常见问题
+- [Android](https://github.com/fluttify-project/tencent_live_fluttify/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
+- [iOS](https://github.com/fluttify-project/tencent_live_fluttify/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
+## 关于Fluttify
